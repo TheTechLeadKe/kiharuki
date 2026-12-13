@@ -1,0 +1,5 @@
+// kiharuki: a c4 library created by `c4c lib`.
+
+fn add(i32 left,i32 right)->i32{
+    return left + right
+}

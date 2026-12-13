@@ -1,0 +1,21 @@
+[package]
+name    = "kiharuki"
+version = "0.1.0"
+#[package]
+
+[defines]
+DEBUG = false
+#[defines]
+
+[dependencies]
+std = "path:../mini_std"
+#[dependencies]
+
+[build]
+name    = "kiharuki"
+target  = "x86_64-linux-gnuc"
+profile = "c4"
+input   = "src/lib.c4"
+output  = "libkiharuki.a"
+library = true
+#[build]
